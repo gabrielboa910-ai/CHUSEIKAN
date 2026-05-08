@@ -58,9 +58,9 @@ const depoimentos = [
 ];
 
 const patrocinadores = [
-    { nome: "arena dojo", instagram: "@arenadojo", link: "https://www.instagram.com/arenadojo?igsh=MXV6dGo3MXhtNWY5ZQ==" },
-    { nome: "Hotelzinho Sonho da mamãe", instagram: "@hotelzinhosonhodamamae", link: "https://www.instagram.com/hotelzinhosonhodamamae?igsh=MXJwaHZzOWZmdTdoZw==" },
-    { nome: "hero1 tech", instagram: "@hero1.tech", link: "https://www.instagram.com/hero1.tech?igsh=MWgzeWF4b2diNWwwbg==" }
+    { nome: "arena dojo", instagram: "@arenadojo", link: "https://www.instagram.com/arenadojo/" },
+    { nome: "Hotelzinho Sonho da mamãe", instagram: "@hotelzinhosonhodamamae", link: "https://www.instagram.com/hotelzinhosonhodamamae?igsh=MXJwaHZzOWZmdTdoZw%3D%3D" },
+    { nome: "hero1 tech", instagram: "@hero1.tech", link: "https://www.instagram.com/hero1.tech?igsh=MWgzeWF4b2diNWwwbg%3D%3D" }
 ];
 
 const instagramPosts = [
